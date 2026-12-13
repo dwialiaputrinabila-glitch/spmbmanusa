@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>masby.rental — Sewa Mobil Terpercaya & Nyaman</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER / NAVIGASI ATAS -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span>masby</span>.rental</a>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav>
+        <ul class="nav-links" id="navMenu">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="katalog.html">Armada</a></li>
+          <li><a href="index.html#layanan">Layanan</a></li>
+          <li><a href="index.html#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO & CAROUSEL GAMBAR (4 DOT) -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="reveal-item is-visible">
+        <div class="hero-badge">
+          <span class="masby-appeal-wave">👋</span> Siap Menemani Perjalanan Anda
+        </div>
+        <h1>Liburan & Bisnis Lancar Bersama Masby.rental</h1>
+        <p>
+          Menyediakan berbagai jenis armada terawat dengan harga terjangkau.
+          Layanan sewa mobil lepas kunci atau dengan driver profesional siap
+          menemani perjalanan Anda.
+        </p>
+        <a href="katalog.html" class="btn">Lihat Semua Pilihan Armada</a>
+      </div>
+
+      <div class="carousel-box reveal-item is-visible">
+        <div class="carousel-track">
+          <div class="carousel-slide is-active">
+            <img src="daihatsuxenia.jpeg" alt="MPV Putih Toyota Avanza">
+            <span class="carousel-caption">MPV Keluarga Nyaman & Irit</span>
+          </div>
+          <div class="carousel-slide">
+            <img src="innovareborn.jpeg" alt="MPV Abu-abu Innova Reborn">
+            <span class="carousel-caption">Innova Reborn — Kabin Luas</span>
+          </div>
+          <div class="carousel-slide">
+            <img src="hiacecommuter.jpeg" alt="Hiace Commuter 15 Kursi">
+            <span class="carousel-caption">Hiace Commuter — Rombongan 15 Kursi</span>
+          </div>
+          <div class="carousel-slide">
+            <img src="toyotalaphard.jpeg" alt="Toyota Alphard Eksekutif">
+            <span class="carousel-caption">Toyota Alphard — VIP & Dinas Eksekutif</span>
+          </div>
+        </div>
+        <div class="carousel-dots" aria-label="Navigasi slide">
+          <button class="carousel-dot is-active" aria-label="Slide 1"></button>
+          <button class="carousel-dot" aria-label="Slide 2"></button>
+          <button class="carousel-dot" aria-label="Slide 3"></button>
+          <button class="carousel-dot" aria-label="Slide 4"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEUNGGULAN (3 KARTU) -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal-item">
+        <h2>Mengapa Memilih Kami?</h2>
+        <p>Standar layanan terbaik untuk kenyamanan dan keamanan setiap perjalanan Anda.</p>
+      </div>
+      <div class="grid-3 reveal-stagger">
+        <div class="card reveal-item">
+          <div class="feature-icon">🚗</div>
+          <h3>Armada Terbaru & Bersih</h3>
+          <p>Kondisi mesin selalu diservis berkala dan kabin dijamin wangi serta bersih demi kenyamanan Anda.</p>
+        </div>
+        <div class="card reveal-item">
+          <div class="feature-icon">💰</div>
+          <h3>Harga Terbaik</h3>
+          <p>Tarif sewa kompetitif dan transparan tanpa ada biaya tersembunyi yang merugikan kantong Anda.</p>
+        </div>
+        <div class="card reveal-item">
+          <div class="feature-icon">🧑‍✈️</div>
+          <h3>Driver Profesional</h3>
+          <p>Driver kami berpengalaman, ramah, menguasai rute jalan, dan selalu mengutamakan keselamatan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILIHAN ARMADA TERBAIK (4 KARTU) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal-item">
+        <h2>Pilihan Armada Terbaik</h2>
+        <p>Pilih mobil yang sesuai dengan kebutuhan perjalanan Anda. Arahkan kursor pada kartu mobil untuk melihat detail.</p>
+      </div>
+
+      <div class="grid-4 reveal-stagger">
+        <!-- 1. Toyota Avanza -->
+        <article class="card reveal-item">
+          <button type="button" class="masby-like-btn" data-car-id="avanza" aria-label="Sukai Toyota Avanza" aria-pressed="false">♡</button>
+          <div class="car-img-wrap">
+            <img src="toyotaavanza.jpeg" alt="Toyota Avanza">
+          </div>
+          <h3>Toyota Avanza</h3>
+          <div class="car-specs"><span>7 Kursi</span> • <span>M/T</span></div>
+          <button type="button" class="btn-outline btn" style="padding:6px 12px;font-size:0.82rem;" data-open-detail data-title="Toyota Avanza (M/T)" data-desc="Kapasitas 7 penumpang, AC double blower, bagasi lega, cocok untuk perjalanan keluarga & dalam kota.">Detail Unit</button>
+          <div class="car-footer">
+            <div>
+              <span class="price-label">Mulai dari</span>
+              <span class="price-value">Rp 350.000</span>
+            </div>
+            <a href="sewa.html?mobil=Toyota%20Avanza&harga=350000&foto=img/avanza.jpg" class="btn">Sewa</a>
+          </div>
+        </article>
+
+        <!-- 2. Toyota Innova Reborn -->
+        <article class="card reveal-item">
+          <button type="button" class="masby-like-btn" data-car-id="innova" aria-label="Sukai Toyota Innova Reborn" aria-pressed="false">♡</button>
+          <div class="car-img-wrap">
+            <img src="innovareborn.jpeg" alt="Toyota Innova Reborn">
+          </div>
+          <h3>Toyota Innova Reborn</h3>
+          <div class="car-specs"><span>7 Kursi</span> • <span>A/T</span></div>
+          <button type="button" class="btn-outline btn" style="padding:6px 12px;font-size:0.82rem;" data-open-detail data-title="Toyota Innova Reborn (A/T)" data-desc="Suspensi empuk, mesin bertenaga, transmisi otomatis halus. Ideal untuk perjalanan luar kota dan bisnis.">Detail Unit</button>
+          <div class="car-footer">
+            <div>
+              <span class="price-label">Mulai dari</span>
+              <span class="price-value">Rp 650.000</span>
+            </div>
+            <a href="sewa.html?mobil=Toyota%20Innova%20Reborn&harga=650000&foto=innovareborn.jpeg" class="btn">Sewa</a>
+          </div>
+        </article>
+
+        <!-- 3. Hiace Commuter -->
+        <article class="card reveal-item">
+          <button type="button" class="masby-like-btn" data-car-id="hiace" aria-label="Sukai Hiace Commuter" aria-pressed="false">♡</button>
+          <div class="car-img-wrap">
+            <img src="hiacecommuter.jpeg" alt="Hiace Commuter">
+          </div>
+          <h3>Hiace Commuter</h3>
+          <div class="car-specs"><span>15 Kursi</span> • <span>M/T</span></div>
+          <button type="button" class="btn-outline btn" style="padding:6px 12px;font-size:0.82rem;" data-open-detail data-title="Hiace Commuter (M/T)" data-desc="Kapasitas 15 penumpang, kabin tinggi dan lapang, sangat nyaman untuk wisata rombongan & study tour.">Detail Unit</button>
+          <div class="car-footer">
+            <div>
+              <span class="price-label">Mulai dari</span>
+              <span class="price-value">Rp 1.100.000</span>
+            </div>
+            <a href="sewa.html?mobil=Hiace%20Commuter&harga=1100000&foto=hiacecommuter.jpeg" class="btn">Sewa</a>
+          </div>
+        </article>
+
+        <!-- 4. Toyota Alphard -->
+        <article class="card reveal-item">
+          <button type="button" class="masby-like-btn" data-car-id="alphard" aria-label="Sukai Toyota Alphard" aria-pressed="false">♡</button>
+          <div class="car-img-wrap">
+            <img src="toyotalaphard.jpeg" alt="Toyota Alphard">
+          </div>
+          <h3>Toyota Alphard</h3>
+          <div class="car-specs"><span>7 Kursi</span> • <span>A/T</span></div>
+          <button type="button" class="btn-outline btn" style="padding:6px 12px;font-size:0.82rem;" data-open-detail data-title="Toyota Alphard (A/T)" data-desc="Kabin VIP mewah dengan captain seat, privasi maksimal untuk tamu penting, acara pernikahan, & dinas.">Detail Unit</button>
+          <div class="car-footer">
+            <div>
+              <span class="price-label">Mulai dari</span>
+              <span class="price-value">Rp 2.500.000</span>
+            </div>
+            <a href="sewa.html?mobil=Toyota%20Alphard&harga=2500000&foto=toyotalaphard.jpeg" class="btn">Sewa</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="center-link">
+        <a href="katalog.html">Lihat Pilihan Mobil Lainnya →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAYANAN TERBAIK KAMI (#layanan) dengan Tab Fade Through -->
+  <section class="section section-alt" id="layanan">
+    <div class="container">
+      <div class="section-head reveal-item">
+        <h2>Layanan Terbaik Kami</h2>
+        <p>Apapun kebutuhan transportasi Anda, kami punya solusinya.</p>
+      </div>
+
+      <div class="tab-bar" role="tablist">
+        <button type="button" class="tab-btn is-active" data-tab-target="tabSemua">Semua Layanan</button>
+        <button type="button" class="tab-btn" data-tab-target="tabWisata">City Tour & Wisata</button>
+        <button type="button" class="tab-btn" data-tab-target="tabBisnis">Dinas & Bisnis</button>
+      </div>
+
+      <div>
+        <div id="tabSemua" data-tab-panel class="grid-2 reveal-stagger">
+          <div class="card reveal-item">
+            <div class="feature-icon">🗺️</div>
+            <h3>Sewa Mobil City Tour</h3>
+            <p>Paket keliling kota, tempat wisata, kuliner, dan pusat perbelanjaan dengan santai.</p>
+          </div>
+          <div class="card reveal-item">
+            <div class="feature-icon">💼</div>
+            <h3>Sewa Mobil Dinas / Bisnis</h3>
+            <p>Layanan eksklusif untuk kebutuhan kunjungan kerja instansi, dinas, maupun perusahaan.</p>
+          </div>
+        </div>
+        <div id="tabWisata" data-tab-panel hidden class="card">
+          <h3>Paket Wisata Yogyakarta & Sekitarnya</h3>
+          <p>Termasuk rute Malioboro, Candi Prambanan, Borobudur, Gunungkidul, serta rekomendasi kuliner lokal bersama driver berpengalaman.</p>
+        </div>
+        <div id="tabBisnis" data-tab-panel hidden class="card">
+          <h3>Paket Korporat & Kunjungan Kerja</h3>
+          <p>Penjemputan bandara YIA tepat waktu, armada eksekutif (Innova Reborn / Alphard), dan invoice resmi perusahaan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (#kontak) -->
+  <footer class="site-footer" id="kontak">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo" style="color:#fff;margin-bottom:10px;"><span>masby</span>.rental</div>
+          <p>Penyedia jasa transportasi terpercaya. Kami siap memberikan pengalaman perjalanan terbaik, aman, nyaman dengan harga yang bersahabat untuk Anda.</p>
+        </div>
+        <div>
+          <h4>Kontak Kami</h4>
+          <p>Jl. Malioboro No. 123, Yogyakarta</p>
+          <p>+62 812-3456-7890</p>
+        </div>
+        <div>
+          <h4>Metode Pembayaran</h4>
+          <div class="payment-badges">
+            <span class="payment-badge">VISA</span>
+            <span class="payment-badge">Mastercard</span>
+            <span class="payment-badge">Transfer Bank</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 masby.rental. Hak Cipta Dilindungi Undang-Undang.
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL STAGING (Slide 1 #3: Latar Redup Saat Dialog Muncul) -->
+  <div class="masby-modal-backdrop" id="stagingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="masby-modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h3 id="modalTitle">Detail Armada</h3>
+        <button type="button" id="closeModalBtn" aria-label="Tutup" style="background:none;border:none;font-size:1.25rem;cursor:pointer;">✕</button>
+      </div>
+      <p id="modalDesc" style="color:var(--text);margin-bottom:18px;"></p>
+      <a href="katalog.html" class="btn" style="width:100%;">Bandingkan di Katalog</a>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

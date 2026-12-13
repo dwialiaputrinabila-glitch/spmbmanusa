@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulir Pemesanan — masby.rental</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span>masby</span>.rental</a>
+      <a href="index.html" class="btn btn-outline" style="padding:8px 14px;font-size:0.88rem;">← Kembali</a>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container grid-2">
+      <!-- RINGKASAN SEWA (Shared Element Foto Mobil) -->
+      <div class="card">
+        <h2 style="margin-bottom:14px;">Ringkasan Sewa</h2>
+        <div class="car-img-wrap" style="height:180px;">
+          <img id="summaryImg" style="view-transition-name: foto-mobil-aktif;" src="toyotaavanza.jpeg" alt="Armada Dipilih">
+        </div>
+        <h3 id="summaryCar">Toyota Avanza</h3>
+        <p style="margin:8px 0;">Estimasi Total: <strong id="summaryPrice" style="color:var(--primary);font-size:1.2rem;">Rp 350.000</strong></p>
+
+        <!-- Slide 3: Switch On/Off Berubah Warna -->
+        <div class="switch-row" style="margin-top:16px;">
+          <label class="masby-switch">
+            <input type="checkbox" id="driverSwitch">
+            <span class="masby-switch-slider"></span>
+          </label>
+          <span id="driverSwitchLabel">Lepas Kunci</span>
+        </div>
+      </div>
+
+      <!-- FORMULIR DATA PEMESAN (Shake Error, Progress Bar >10s, Submit->Centang + Konfeti) -->
+      <div class="card">
+        <h2 style="margin-bottom:16px;">Formulir Data Pemesan</h2>
+        <form id="sewaForm" novalidate>
+          <div class="form-group">
+            <label for="namaPemesan">Nama Lengkap *</label>
+            <input type="text" id="namaPemesan" class="form-control" placeholder="Contoh: Budi Santoso" required>
+          </div>
+          <div class="form-group">
+            <label for="noWa">Nomor WhatsApp *</label>
+            <input type="tel" id="noWa" class="form-control" placeholder="0812-xxxx-xxxx" required>
+          </div>
+          <div class="form-group">
+            <label for="durasiHari">Durasi Sewa (Hari) *</label>
+            <input type="number" id="durasiHari" class="form-control" value="1" min="1" required>
+          </div>
+          <div class="form-group">
+            <label for="dokumenSim">Unggah Foto SIM/KTP (Opsional, maks 5 MB)</label>
+            <input type="file" id="dokumenSim" class="form-control" accept="image/*,.pdf">
+            <div class="masby-progress-wrap" id="uploadProgressWrap" hidden>
+              <div class="masby-progress-track">
+                <div class="masby-progress-fill" id="uploadProgressFill"></div>
+              </div>
+              <div class="masby-progress-meta">
+                <span id="uploadProgressPct">0%</span>
+                <span id="uploadProgressEta">Memproses...</span>
+              </div>
+            </div>
+            <div class="masby-error-box" id="uploadErrorBox" hidden></div>
+          </div>
+
+          <button type="submit" id="submitSewaBtn" class="btn" style="width:100%;">Kirim Pesanan</button>
+          <div class="masby-error-box" id="formErrorBox" hidden></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
